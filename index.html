@@ -25,10 +25,13 @@
     .enquiry-card .form-note { margin-top: .9rem; }
     .contact-links { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.2rem 0; }
     .contact-details p { margin: .5rem 0; }
-    .mechanical-capabilities h4 { font-size: .92rem; font-weight: 700; margin: 1.1rem 0 .5rem; }
-    .mechanical-capabilities ul { margin: .4rem 0 1rem; padding-left: 1.2rem; line-height: 1.45; }
-    .mechanical-capabilities li { margin: .24rem 0; }
-    .mechanical-capabilities .capability-note { font-size: .82rem; margin-top: 1rem; }
+    .mechanical-capabilities h4, .fabrication-capabilities h4 { font-size: .92rem; font-weight: 700; margin: 1.1rem 0 .5rem; }
+    .mechanical-capabilities ul, .fabrication-capabilities ul { margin: .4rem 0 1rem; padding-left: 1.2rem; line-height: 1.45; }
+    .mechanical-capabilities li, .fabrication-capabilities li { margin: .24rem 0; }
+    .mechanical-capabilities .capability-note, .fabrication-capabilities .capability-note { font-size: .82rem; margin-top: 1rem; }
+    #services .service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+    #services .service-grid > .service-card { grid-column: auto; grid-row: auto; min-width: 0; overflow-wrap: break-word; }
+    @media (max-width: 760px) { #services .service-grid { grid-template-columns: minmax(0, 1fr); } }
     .privacy-note { max-width: 75ch; margin-top: 1.5rem; font-size: .92rem; }
   </style>
 </head>
@@ -53,13 +56,13 @@
           <h1>Skilled Trades.<br>Reliable Delivery.<br><span>Shared Success.</span></h1>
           <p class="hero-lead">Supplying experienced mechanical and industrial tradespeople for mining shutdowns, fixed-plant maintenance, backfill and project support across Western Australia.</p>
           <div class="hero-actions"><a class="btn primary" href="#clients">Request Skilled Trades</a><a class="btn ghost" href="#join">Join VisWest</a></div>
-          <p class="hero-mini">Mechanical Fitters • Boilermakers • Dual Trade • Shutdown Support</p>
+          <p class="hero-mini">Mechanical Fitters • Boilermakers &amp; Welders • Dual Trade • Shutdown Support</p>
         </div>
         <aside class="hero-panel" aria-label="Specialist workforce overview">
           <div class="panel-topline"></div><p class="panel-kicker">SPECIALIST WORKFORCE</p>
           <h2>Practical experience. Site-focused people.</h2>
           <p>We are ready to support industrial clients with capable tradespeople matched to their scope, safety requirements and mobilisation schedule.</p>
-          <ul class="workforce-list"><li><span>Mechanical Fitters</span><b>Fixed Plant</b></li><li><span>Boilermakers / Fabricators</span><b>Maintenance</b></li><li><span>Dual-Trade Technicians</span><b>Multi-skilled</b></li><li><span>Shutdown Personnel</span><b>Flexible Support</b></li></ul>
+          <ul class="workforce-list"><li><span>Mechanical Fitters</span><b>Fixed Plant</b></li><li><span>Boilermakers / Welders / Fabricators</span><b>Specialist Welding</b></li><li><span>Dual-Trade Technicians</span><b>Multi-skilled</b></li><li><span>Shutdown Personnel</span><b>Flexible Support</b></li></ul>
           <p class="panel-badge">WA-based • Insurance issued • Safety focused</p>
         </aside>
       </div>
@@ -97,7 +100,27 @@
           </ul>
           <p class="capability-note">Personnel supplied subject to verified competency, availability, agreed scope and site requirements.</p>
         </article>
-        <article class="service-card"><p class="service-num">02</p><h3>Boilermakers &amp; Fabricators</h3><p>Welding, fabrication, structural maintenance, chutes, liners and plant repairs.</p></article>
+        <article class="service-card fabrication-capabilities"><p class="service-num">02</p><h3>Boilermakers, Welders &amp; Fabricators</h3><p>Experienced tradespeople for specialist welding, metal fabrication, structural maintenance and mining equipment repairs. Our workforce includes coded welders and personnel experienced in TIG, MIG, aluminium welding and gouging.</p>
+          <h4>Specialist welding capabilities</h4>
+          <ul>
+            <li>TIG welding (GTAW)</li>
+            <li>MIG / MAG welding (GMAW)</li>
+            <li>Aluminium welding and fabrication</li>
+            <li>Gouging, weld removal and joint preparation</li>
+            <li>Coded welding personnel for applicable procedures</li>
+          </ul>
+          <h4>Fabrication &amp; maintenance support</h4>
+          <ul>
+            <li>Structural steel fabrication and repairs</li>
+            <li>Chute, hopper and liner maintenance</li>
+            <li>Fixed-plant equipment and component repairs</li>
+            <li>Platework, cutting, grinding and fit-up</li>
+            <li>Shutdown welding and fabrication support</li>
+          </ul>
+          <h4>Additional scope enquiries</h4>
+          <p>Ask us about stick welding (SMAW), flux-cored welding (FCAW), stainless steel, pipe welding, hardfacing and wear protection. Personnel can be assessed against the specific material, process and project requirements.</p>
+          <p class="capability-note">Coded welding assignments are subject to verification of current welder qualifications, applicable welding procedures, material, position, scope and client/site requirements.</p>
+        </article>
         <article class="service-card"><p class="service-num">03</p><h3>Dual-Trade Personnel</h3><p>Multi-skilled personnel for maintenance and multidisciplinary industrial work.</p></article>
         <article class="service-card"><p class="service-num">04</p><h3>Shutdown &amp; Backfill Support</h3><p>Day and night shift workforce enquiries, planned outages, relief coverage and experienced crew leads, subject to availability.</p></article>
       </div>
