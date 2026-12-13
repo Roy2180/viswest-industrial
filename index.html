@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="VisWest Industrial Services Pty Ltd is operational and ready to support mining shutdowns, fixed-plant maintenance, backfill and industrial projects across Western Australia.">
+  <meta name="description" content="VisWest Industrial Services Pty Ltd provides skilled trades for mining shutdowns, fixed-plant maintenance and backfill across Western Australia. Engineering, reverse engineering and technical drafting enquiries welcome.">
   <meta name="theme-color" content="#08111f">
-  <meta property="og:title" content="VisWest Industrial Services | WA Industrial Workforce">
-  <meta property="og:description" content="Operational and ready to mobilise skilled trades for shutdowns, fixed-plant maintenance and industrial projects across Western Australia.">
+  <meta property="og:title" content="VisWest Industrial Services | WA Trades &amp; Technical Services">
+  <meta property="og:description" content="Skilled trades for mining shutdowns, fixed-plant maintenance and industrial projects across Western Australia. Mechanical engineering and technical drafting enquiries welcome.">
   <meta property="og:image" content="https://www.viswest.com.au/viswest-hero.webp">
   <link rel="canonical" href="https://www.viswest.com.au/">
-  <title>VisWest Industrial Services | WA Industrial Workforce</title>
+  <title>VisWest Industrial Services | WA Trades &amp; Technical Services</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
@@ -32,6 +32,16 @@
     #services .service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
     #services .service-grid > .service-card { grid-column: auto; grid-row: auto; min-width: 0; overflow-wrap: break-word; }
     @media (max-width: 760px) { #services .service-grid { grid-template-columns: minmax(0, 1fr); } }
+    #services .service-grid > .engineering-capabilities { grid-column: 1 / -1; }
+    .engineering-capabilities { border-top: 4px solid #c7a33b; }
+    .engineering-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; }
+    .engineering-columns h4 { font-size: .92rem; margin: 1rem 0 .5rem; }
+    .engineering-columns ul { padding-left: 1.2rem; margin: .5rem 0 1rem; line-height: 1.5; }
+    .engineering-columns li { margin: .25rem 0; }
+    .engineering-capabilities .capability-note { font-size: .86rem; line-height: 1.5; margin: 1rem 0; }
+    .engineering-capabilities .btn { white-space: normal; text-align: center; }
+    #engineering { scroll-margin-top: 6rem; }
+    @media (max-width: 760px) { .engineering-columns { grid-template-columns: minmax(0, 1fr); gap: 0; } }
     .privacy-note { max-width: 75ch; margin-top: 1.5rem; font-size: .92rem; }
   </style>
 </head>
@@ -56,7 +66,7 @@
           <h1>Skilled Trades.<br>Reliable Delivery.<br><span>Shared Success.</span></h1>
           <p class="hero-lead">Supplying experienced mechanical and industrial tradespeople for mining shutdowns, fixed-plant maintenance, backfill and project support across Western Australia.</p>
           <div class="hero-actions"><a class="btn primary" href="#clients">Request Skilled Trades</a><a class="btn ghost" href="#join">Join VisWest</a></div>
-          <p class="hero-mini">Mechanical Fitters • Boilermakers &amp; Welders • Dual Trade • Shutdown Support</p>
+          <p class="hero-mini">Mechanical Fitters • Boilermakers &amp; Welders • Dual Trade • Shutdown Support • <a href="#engineering" style="color:inherit;text-decoration:underline">Engineering &amp; Drafting Enquiries</a></p>
         </div>
         <aside class="hero-panel" aria-label="Specialist workforce overview">
           <div class="panel-topline"></div><p class="panel-kicker">SPECIALIST WORKFORCE</p>
@@ -68,8 +78,8 @@
       </div>
     </section>
     <section class="section" id="services"><div class="shell">
-      <p class="eyebrow dark">WORKFORCE SERVICES</p>
-      <div class="section-heading-row light-copy"><h2 class="section-title">Trade support matched to your site requirements.</h2><p>VisWest provides specialist labour supply for recruitment, mining, maintenance, fabrication and industrial contractors across Western Australia. We welcome requests for upcoming shutdowns, planned maintenance and longer-term backfill.</p></div>
+      <p class="eyebrow dark">WORKFORCE &amp; TECHNICAL SERVICES</p>
+      <div class="section-heading-row light-copy"><h2 class="section-title">Trade and technical support matched to your site requirements.</h2><p>VisWest provides specialist labour supply for recruitment, mining, maintenance, fabrication and industrial contractors across Western Australia. We welcome requests for upcoming shutdowns, planned maintenance and longer-term backfill, as well as enquiries for mechanical engineering and technical drafting support.</p></div>
       <div class="service-grid light-cards">
         <article class="service-card featured mechanical-capabilities"><p class="service-num">01</p><h3>Mechanical Fitters</h3><p>Skilled mechanical tradespeople for fixed-plant maintenance, equipment rebuilds, installation, commissioning and shutdown support.</p>
           <h4>Equipment capabilities</h4>
@@ -123,6 +133,34 @@
         </article>
         <article class="service-card"><p class="service-num">03</p><h3>Dual-Trade Personnel</h3><p>Multi-skilled personnel for maintenance and multidisciplinary industrial work.</p></article>
         <article class="service-card"><p class="service-num">04</p><h3>Shutdown &amp; Backfill Support</h3><p>Day and night shift workforce enquiries, planned outages, relief coverage and experienced crew leads, subject to availability.</p></article>
+        <article class="service-card engineering-capabilities" id="engineering">
+          <p class="service-num">05 &bull; ENGINEERING ENQUIRIES WELCOME</p>
+          <h3>Mechanical Engineering, Reverse Engineering &amp; Technical Drafting</h3>
+          <p>Connecting practical fixed-plant maintenance experience with mechanical engineering knowledge. VisWest welcomes enquiries for technical support to mining, maintenance, fabrication and heavy-industry clients.</p>
+          <div class="engineering-columns">
+            <div>
+              <h4>Reverse engineering &amp; CAD drafting</h4>
+              <ul>
+                <li>Mechanical component reverse engineering and dimensional measurement</li>
+                <li>2D technical drawings and 3D CAD modelling</li>
+                <li>As-built drawings and existing drawing updates</li>
+                <li>Fabrication and machining drawing preparation</li>
+                <li>Obsolete spare part reproduction support, where authorised</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Maintenance &amp; technical support</h4>
+              <ul>
+                <li>Component documentation and assembly drawings</li>
+                <li>Bill of materials (BOM) preparation</li>
+                <li>Equipment modification and maintenance improvement concepts</li>
+                <li>Technical documentation for maintenance and fabrication</li>
+              </ul>
+            </div>
+          </div>
+          <p class="capability-note">Engineering enquiries are assessed individually. Acceptance is subject to confirmed competency, availability, insurance coverage for the specific services, applicable registration requirements and agreed scope. Designs for safety-critical applications require appropriate qualified review and approval. Reverse engineering is subject to client authorisation and intellectual property rights.</p>
+          <a class="btn primary" href="mailto:info@viswest.com.au?subject=VisWest%20-%20Engineering%20and%20Technical%20Drafting%20Enquiry&amp;body=Hello%20VisWest%2C%0A%0ACompany%3A%0AContact%20name%3A%0AProject%20or%20component%3A%0ARequired%20drawings%20or%20technical%20support%3A%0AIntended%20application%3A%0ATarget%20date%3A%0A%0AThank%20you.">Enquire About Engineering Services</a>
+        </article>
       </div>
     </div></section>
     <section class="section dark-section" id="why"><div class="shell">
@@ -145,13 +183,13 @@
       <div class="data-form enquiry-card"><div class="form-heading"><div><strong>Register your interest</strong><span>Workforce enquiries</span></div><span class="mode-pill">EMAIL ENQUIRY</span></div><p>Introduce yourself by email and include:</p><ul><li>Your name, trade and general location</li><li>Relevant industry experience and tickets</li><li>Availability and general Australian work-rights status</li></ul><a class="btn primary full" href="mailto:recruitment@viswest.com.au?subject=VisWest%20-%20Workforce%20Expression%20of%20Interest&amp;body=Hello%20VisWest%2C%0A%0AName%3A%0ATrade%3A%0AGeneral%20location%3A%0ARelevant%20experience%3A%0ATickets%3A%0AAvailability%3A%0AGeneral%20Australian%20work%20rights%20status%3A%0A%0AThank%20you.">Email Your Interest</a><p class="form-note">Opens your email application. No web form or file upload is used. Opportunities are subject to availability and eligibility. Do not send identity documents or sensitive records in an initial enquiry.</p></div>
     </div></section>
     <section class="section client-section" id="clients"><div class="shell form-layout reverse">
-      <div class="form-copy client-copy"><p class="eyebrow">FOR CLIENTS</p><h2 class="section-title light">Need experienced trades for your next project?</h2><p>VisWest is operational and accepting labour supply requests for planned shutdowns, fixed-plant maintenance, workforce backfill and industrial projects.</p><div class="client-points"><span>Mechanical Fitters</span><span>Boilermakers</span><span>Dual Trade</span><span>Shutdown Support</span></div><div class="info-box dark-info"><strong>Insurance &amp; mobilisation readiness</strong><p>Insurance coverage has been issued. Contact us for relevant insurance documentation and to confirm your project requirements. Mobilisation remains subject to policy terms, worker availability, agreed commercial terms and client/site approvals.</p></div></div>
+      <div class="form-copy client-copy"><p class="eyebrow">FOR CLIENTS</p><h2 class="section-title light">Need experienced trades for your next project?</h2><p>VisWest is operational and accepting labour supply requests for planned shutdowns, fixed-plant maintenance, workforce backfill and industrial projects.</p><div class="client-points"><span>Mechanical Fitters</span><span>Boilermakers</span><span>Dual Trade</span><span>Shutdown Support</span></div><div class="info-box dark-info"><strong>Insurance &amp; mobilisation readiness</strong><p>Insurance coverage has been issued for our workforce supply operations. Contact us for relevant insurance documentation and to confirm your project requirements. Mobilisation remains subject to policy terms, worker availability, agreed commercial terms and client/site approvals.</p></div></div>
       <div class="data-form dark-form enquiry-card"><div class="form-heading"><div><strong>Request skilled trades</strong><span>Client enquiries</span></div><span class="mode-pill">EMAIL ENQUIRY</span></div><p>To help us assess your request, include:</p><ul><li>Company and contact details</li><li>Trades and number of personnel</li><li>Site, dates, duration and roster</li><li>Scope, required tickets and induction requirements</li></ul><a class="btn primary full" href="mailto:info@viswest.com.au?subject=VisWest%20-%20Labour%20Supply%20Enquiry&amp;body=Hello%20VisWest%2C%0A%0ACompany%3A%0AContact%20name%3A%0APhone%3A%0ATrades%20and%20quantity%3A%0ASite%3A%0AStart%20date%3A%0ADuration%20and%20roster%3A%0AScope%20and%20requirements%3A%0A%0AThank%20you.">Email a Labour Request</a><p class="form-note">Opens your email application. An enquiry does not confirm a booking or create a supply agreement.</p></div>
     </div></section>
-    <section class="section" id="contact"><div class="shell contact-details"><p class="eyebrow dark">CONTACT</p><h2 class="section-title">Get in touch with VisWest</h2><p><strong>VisWest Industrial Services Pty Ltd</strong><br>Western Australia</p><p><strong>General &amp; client enquiries:</strong> <a href="mailto:info@viswest.com.au">info@viswest.com.au</a><br>Workforce supply requests, quotations and business enquiries.</p><p><strong>Administration:</strong> <a href="mailto:admin@viswest.com.au">admin@viswest.com.au</a><br>General administration, workforce coordination and onboarding enquiries.</p><p><strong>Recruitment:</strong> <a href="mailto:recruitment@viswest.com.au">recruitment@viswest.com.au</a><br>Trade opportunities and workforce expressions of interest.</p><p>Phone: <a href="tel:+61498810340">0498 810 340</a></p><p>Website: <a href="https://www.viswest.com.au/">www.viswest.com.au</a></p><div class="contact-links"><a class="btn primary" href="mailto:info@viswest.com.au">Email VisWest</a><a class="btn primary" href="mailto:admin@viswest.com.au">Email Administration</a><a class="btn primary" href="tel:+61498810340">Call VisWest</a></div><div class="privacy-note" id="privacy"><strong>Enquiry privacy</strong><p>This page does not collect or upload application data through a website form. If you choose to email VisWest, your information is provided through your email service for the purpose of responding to your enquiry and discussing suitable opportunities. Please do not send passports, identity numbers, medical information or other sensitive documents in an initial enquiry. Contact us for any questions about your enquiry information.</p></div></div></section>
+    <section class="section" id="contact"><div class="shell contact-details"><p class="eyebrow dark">CONTACT</p><h2 class="section-title">Get in touch with VisWest</h2><p><strong>VisWest Industrial Services Pty Ltd</strong><br>Western Australia</p><p><strong>General &amp; client enquiries:</strong> <a href="mailto:info@viswest.com.au">info@viswest.com.au</a><br>Workforce supply requests, quotations and business enquiries.</p><p><strong>Administration:</strong> <a href="mailto:admin@viswest.com.au">admin@viswest.com.au</a><br>General administration, workforce coordination and onboarding enquiries.</p><p><strong>Recruitment:</strong> <a href="mailto:recruitment@viswest.com.au">recruitment@viswest.com.au</a><br>Trade opportunities and workforce expressions of interest.</p><p><strong>Engineering &amp; technical drafting enquiries:</strong> <a href="mailto:info@viswest.com.au?subject=VisWest%20-%20Engineering%20and%20Technical%20Drafting%20Enquiry&amp;body=Hello%20VisWest%2C%0A%0ACompany%3A%0AContact%20name%3A%0AProject%20or%20component%3A%0ARequired%20drawings%20or%20technical%20support%3A%0AIntended%20application%3A%0ATarget%20date%3A%0A%0AThank%20you.">info@viswest.com.au</a><br>Reverse engineering, CAD drawings and technical support requests, subject to scope and coverage confirmation.</p><p>Phone: <a href="tel:+61498810340">0498 810 340</a></p><p>Website: <a href="https://www.viswest.com.au/">www.viswest.com.au</a></p><div class="contact-links"><a class="btn primary" href="mailto:info@viswest.com.au">Email VisWest</a><a class="btn primary" href="mailto:admin@viswest.com.au">Email Administration</a><a class="btn primary" href="tel:+61498810340">Call VisWest</a></div><div class="privacy-note" id="privacy"><strong>Enquiry privacy</strong><p>This page does not collect or upload application data through a website form. If you choose to email VisWest, your information is provided through your email service for the purpose of responding to your enquiry and discussing suitable opportunities. Please do not send passports, identity numbers, medical information or other sensitive documents in an initial enquiry. Contact us for any questions about your enquiry information.</p></div></div></section>
     <section class="section status-section"><div class="shell status-grid"><div><small>STATUS</small><strong>Operational</strong></div><div><small>INSURANCE</small><strong>Coverage issued</strong></div><div><small>FOCUS</small><strong>Western Australia</strong></div><div><small>MODEL</small><strong>Specialist labour supply</strong></div></div></section>
   </main>
-  <footer><div class="shell footer-grid"><div class="brand footer-brand brand-logo"><img src="viswest-logo.png" alt="VisWest Industrial Services" class="brand-logo-img"></div><p>Skilled Trades. Reliable Delivery. Shared Success.</p><p class="legal">© 2026 VisWest Industrial Services Pty Ltd. All workforce supply and engagement arrangements are subject to agreed terms, eligibility, insurance and site requirements. <a href="#privacy">Enquiry privacy</a>.</p></div></footer>
+  <footer><div class="shell footer-grid"><div class="brand footer-brand brand-logo"><img src="viswest-logo.png" alt="VisWest Industrial Services" class="brand-logo-img"></div><p>Skilled Trades. Reliable Delivery. Shared Success.</p><p class="legal">© 2026 VisWest Industrial Services Pty Ltd. All workforce supply and technical service engagements are subject to agreed scope, terms, competency, applicable insurance and site requirements. <a href="#privacy">Enquiry privacy</a>.</p></div></footer>
   <script>
     const menuButton = document.querySelector('.menu-btn');
     const nav = document.querySelector('.site-nav');
